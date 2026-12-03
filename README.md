@@ -29,7 +29,7 @@ This repository brings together learning material from **Advance Python Programm
 .
 ├── APP/  (39 Python files · 0 notebooks)
 ├── Assignments/  (1 Python files · 4 notebooks)
-├── Class/  (4 Python files · 29 notebooks)
+├── Class/  (4 Python files · 30 notebooks)
 └── Lab/  (25 Python files · 15 notebooks)
 ```
 <!-- END GENERATED CONTENTS -->
